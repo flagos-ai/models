@@ -1,0 +1,140 @@
+{
+  "version": "rn_original_v_and_FG_loss_views_accepted_20261018_v1",
+  "acceptance": {
+    "user_accepted_current_result": true,
+    "date": "2026-10-18",
+    "H100_parity": false,
+    "complete_same_batch_AA_AB_update_gate_passed": true,
+    "all_138_prediction_channels_bitwise": true,
+    "short_multistep_scalar_screen_all_passed": false,
+    "frozen_scalar_relative_screen": 1e-06,
+    "screen_not_relaxed": true,
+    "short_max_relative_loss_difference": 3.37402477504217e-06,
+    "original_multistep_AA_max_relative_difference": 4.382651493196755e-06,
+    "long_training_convergence_not_tested": true,
+    "TF32x3_included": false,
+    "research_device_union_s": 3.9936970510253906,
+    "research_MFU_percent": 10.197318294221581,
+    "research_relative_H100_MFU": 0.927139099839048,
+    "merged_FG_kind_coverage": "33/38"
+  },
+  "packages": {
+    "torch": "2.8.0+metax3.3.0.2",
+    "flagtree": "0.5.1+metax3.0",
+    "flag-gems": "5.0.2",
+    "numpy": "1.26.4",
+    "PyYAML": "6.0.3"
+  },
+  "fg_files": 1708,
+  "fg_digest": "419d6078146620f80950332d804228bbe8c99b7840943cfe215c24a62f802cdb",
+  "unused": [
+    "conv2d",
+    "layer_norm_backward",
+    "slice_backward",
+    "convolution_backward",
+    "cat",
+    "copy_",
+    "bmm"
+  ],
+  "formal_sources": {
+    "config/infer_lgunet.yaml": "1fcd720d1aeac20af72eaebde50655c0bd35a44d2ee5c7ef494586d9c94a5970",
+    "continuous_inference.py": "57de4b91e7d782d0be118f7b5377839f66e1f5e57aa2cf3740d8f94c010f6536",
+    "datasets/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "datasets/era5_finetune_f32.py": "cd954d518b14a9103daaf6529d3adb4aa0cd6f0d3026f24a9639d6896b0ce912",
+    "datasets/era5_npy_f32.py": "474943374e70d4043bcbf0c57898a208cd3f8f18943f9fa6c322d10227c64d11",
+    "datasets/mean_std.json": "16e4ba11ffefa9425482b10587e946203fe8c7d0b07d8217373070f531c1c6eb",
+    "datasets/mean_std_single.json": "1978cce817083ca0b037d29bde1c2d6baab0cce7c93d739bc92a022260fbbb41",
+    "models/MTS2d_finetune.py": "731cb252265433b4ac70ed1a6276c4f5ba047344c0bba9cc870cfb7020079d92",
+    "models/MTS2d_model.py": "18f87cd8066dda9a931773d74434a2c18811adcd053239848698a45fcd83f64a",
+    "models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "models/infer_lgunet.py": "215e6ad3ab7a900257f0f1cf386a2a5b3b92ff20d6ab14948cf48621ade390f4",
+    "models/model.py": "c0766debced6c2dae6e549a1a3cadd059ec8cef98d9d389f41760b0f3c21743d",
+    "networks/LGUnet_all.py": "dfeb9809134f92a3d839c470429adf6aaf84987aede84a9a43085b97ba1af2c9",
+    "networks/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "networks/infer_lgunet.py": "64ee83828dabc7d288f3c437c5528a7c9703bfaeff73e7cbc091fbd07a34cbd6",
+    "networks/utils/Attention.py": "150f6386eca76f3e55dad89b7bc6302fe683c5b49ca814272bf7ec1aa30aba1b",
+    "networks/utils/Blocks.py": "ea07d645af4f8701c8f230479fba8fade97cb086218858ad977a54c09ac6e8ae",
+    "networks/utils/checkpoint_wrapper.py": "6af600d8d82af89dc2ebcd667d4f83e85ae9312c1b367fbdb69cba8e4c669967",
+    "networks/utils/positional_encodings.py": "6f202d59d9cfc4690b2e4f77ba890ad2aa381cb72ee4e746e2743fc19852b6db",
+    "networks/utils/swinblock.py": "1190f95ad1d39df0ed674cd187d33b1e8c4955ae27a466cf9e7cf02b3de38ad1",
+    "networks/utils/utils.py": "146ea85bfc19e484c61b7fc160c7ae46bcd5a64aa96e407a4a448bba5581ba0c",
+    "replay/replay_buff.py": "fe0e00722701a92738ea8bec22195ea7670fd498ecc72b9707edf970fcf7bce1",
+    "run_train.sh": "1c864f3305e99c17e7eb954bc923a4aa5d30810a20860c4a664cda38ae194c9a",
+    "utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "utils/accelerator.py": "4f84ee53e9c0bd1aa5dd0f908c46155f4f0dd25f353396d8ea538c895d572be1",
+    "utils/builder.py": "319b0cd3457fb1e6708781975cd3f35445bd5c407510e19c80e6283ef260f312",
+    "utils/distributedsample.py": "42e688c7c5871630cecc851bfdf13a8c392cb306a60d20253a3a3e4c45adf577",
+    "utils/flaggems_runtime.py": "55b98f81b112c9c32529ad8bbcd3f65746312bc828b98b6956994026fd89aefc",
+    "utils/logger.py": "c6443448f08b641d523734c07ac483a9169b0c0a700de9644a01339a226174e5",
+    "utils/misc.py": "04849807defadcb40b6cc8aa39f2ad156c0d2d0194e3bca7bab727674361ee46",
+    "utils/runtime_guard.py": "a554637d866ff5b78ab662c4c9241b6aeebf0052a99b339734090f77effc8542",
+    "config/platforms/metax.yaml": "474cd5324e237f121f07ce7648c621468d5b6ae2be5763bce3820059decf39ea",
+    "../fengwu_runtime/accelerator.py": "6450ed4b62d7cd21504f9b5979db711df14557b0ff90209d641bacff1ee63fc2",
+    "../fengwu_runtime/flaggems.py": "f4b99dee90f8b5a219b907e591e4ecefdc1da1d41f2f84d880ee2aa8694bebf3",
+    "../fengwu_runtime/runtime_guard.py": "a23815e4c5dde555f4080c252ed5c6fa4c69068e1820bbc5768628b554636a70",
+    "../fengwu_runtime/optimization.py": "e4bf3a601f34d175a33a88ce32677120d4507c66c3b3828963d1097319751cee",
+    "../fengwu_runtime/timing.py": "ab2d1031ae791f199960d003ee4723270ff3119b662db389cfa60e2cc0efad5c",
+    "../fengwu_runtime/identity.py": "136c39bde243b3736b0e0e1ec183b54d0373f6aaca1fe540a71982b81fbf90f0",
+    "../fengwu_runtime/configuration.py": "bd8563553edc5e8b75e9e355ac4004ba934d7af277830530807822437dc68b98",
+    "../fengwu_version.py": "14daa67502feace6c48e28d90cc4090b951804f95cd02f0fa88cf8633d593339",
+    "../fengwu_runtime/profilers/ascend.py": "dbba357c634e4a8d07dc671fcd266f59eb90c54e2b21933ef81cf2a8c43cc35b",
+    "../fengwu_runtime/profilers/musa.py": "6c5f67777b918459fd6c301ee3ed66c367d27e58aeb84053132f66d4c51799d0",
+    "../fengwu_runtime/profilers/musa_activity.cpp": "4dd8be99af637efed51f970b6eeaf3ee1895207e36d1eeaa22b600f047d8bf69",
+    "../fengwu_runtime/profilers/musa_analyzer.py": "3bb3b7366e993ef5a37e706c99a24c9ee7a496dbb8f55aee58da6232943db135",
+    "../fengwu_runtime/profilers/__init__.py": "64cb9bbe986f1984f0411b932a1f29be9ab89ea9ef8b3c5a8473d766e2b08ac1",
+    "utils/compute_time.py": "2ab8a0fc62a2e0e3b1f2a834956668fd336918deae3c199354ee683607074cf6",
+    "../fengwu_runtime/compute_time.py": "885f26c0aaad09433a4068d8249001b3e4f7f491c2d0bc1a6c1db66b72b4e55e",
+    "../fengwu_runtime/run_clock.py": "393d69e5233604dd076ebfdae38c375aa7bb9ea6b4f2621bf9d08be7b7b6f5e4"
+  },
+  "helper_sources": {
+    "rope.py": "91ccc6b194f8a8a7342fac668380d0ce15ac0864283b7f0e38f45986e9545187",
+    "flat_loss.py": "d0ad5bfee4fa70db3a91f3140685d19652d5296c9d0bdeefcc1bb13c23600eed",
+    "__init__.py": "fc99b97dd37aef0c7314ed32aee8e55db9f04aa9a35698abd73cc189536739ef"
+  },
+  "language_sources": {
+    "language/core.py": "9da90767eae37951c346242da80be1f5453537e644127b6712af162dc9082c12",
+    "language/extra/libdevice.py": "9dd5a3c85353b7edbbc93a825f5be3cf6a9d431496e0d9b461203e8967121ef4",
+    "language/extra/cuda/libdevice.py": "5a262e5667ad513f05ef843c6ae42d0e7912414ffeae4c85d1d3a0ba30e1b890",
+    "backends/metax/compiler.py": "13f0cc46314dcc2c3ceffcfbd5e0cb7c531ed41ddec2b234a38ba63a055cbe43",
+    "backends/metax/driver.py": "6396ca5adf359a2be776e732be82d12678f426c8e8c3f55333a60d2156308789"
+  },
+  "research_provenance": {
+    "full_update_result_sha256": "077d47e57c6db39835f55487b4625cb00b0c3c24567abc9489b1555934f3b40d",
+    "new_combined_admission_sha256": "38968654e43cd8405e270ad96f3ee6e810e492402d59eff8609d69f1b16fe09c",
+    "actual_FG_coverage_review_sha256": "ad2f668ecd26d280a9c8433d4224f2b370b03ed59f1fbed305f38fab5aaf3386",
+    "original_research_archive_index_sha256": "57dc71711d86d4e4bb25abc222717213fdece5775792053f8d6bf608284913d8",
+    "rejected_tf32x3_review_sha256": "5b44066dce6fdfcb371a7d6e2bd1e4689d1e85997cbd83b0a3f0eb70bd902d71"
+  },
+  "integration": {
+    "version": "1.0.0rc1",
+    "hardware_requalified": false,
+    "original_contract_sha256": "c80beea2d406a279ba4014f47e6a31c7255d16b772ceb57fd6898f3254814db6",
+    "orchestration_fingerprint_changes": {
+      "utils/accelerator.py": {
+        "before": "45218e4dff32d74ae789d9d9f2e60fa93ba2052b89a4ff2d93f58874cc1a2e22",
+        "after": "de36c78baa4cdbdab832f2d0b75b1ea6efee65141a35840728cbacec3c6870f5",
+        "reason": "compatibility import to shared runtime"
+      },
+      "utils/flaggems_runtime.py": {
+        "before": "4d8d0f078b786f30aec676260545b8a12d3d757bd846ee268b542ce96afab407",
+        "after": "1153b3c0da2d76a88948a6385c71435c2abde72737c8c2334f95587a99a8cac5",
+        "reason": "compatibility import to shared runtime"
+      },
+      "utils/runtime_guard.py": {
+        "before": "986624f3b5fcf853fa3765b9b0cce0689e7782df7721c11bacfb780dd4f6484a",
+        "after": "bf87dadfc9677d05f0bf5d02914f0152e2ae1ff88db91aca140036fd88812245",
+        "reason": "compatibility import to shared runtime"
+      }
+    },
+    "live_policy_migration": {
+      "file": "FengWu_train/utils/metax_train_opt/rope.py",
+      "old_source_sha256": "fcb5f1d4035e66ae26b04ff4ddef78d315e08dd501db77ae264fe34ad3d4ed37",
+      "new_source_sha256": "6810c683c53d4f37a6d1129499ace009773f64af2e7442cad4bc22a2353031ab",
+      "old_runtime_sha256": "4d8d0f078b786f30aec676260545b8a12d3d757bd846ee268b542ce96afab407",
+      "new_runtime_sha256": "0bbe8c447256bf74266765403019b7348e446bc0c19aaa148847ebee4c241779",
+      "entire_AST_except_single_admission_constant_identical": true,
+      "qualification": "candidate; hardware regression still required"
+    },
+    "shared_runtime_guarded_transitively": true
+  }
+}

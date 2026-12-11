@@ -1,0 +1,51 @@
+{
+  "bundle_version": "1.0.10",
+  "revision": "fengwu-FlagGems-pinned-multiplatform-20261030",
+  "single_upstream_commit": false,
+  "model_release_manifest_sha256": "e2a205c9eb2c03b2e058a701a0ae6c9591a1a51166e2a45a3c14a64c5ba2858f",
+  "components": {
+    "base_ascend": {
+      "root": "bases/ascend",
+      "manifest": "manifests/base_ascend.json",
+      "manifest_sha256": "3d57bb5149c57d33db426ec08dd34405f7261aa0af00f73fb1841f883cc2db54"
+    },
+    "base_metax": {
+      "root": "bases/metax",
+      "manifest": "manifests/base_metax.json",
+      "manifest_sha256": "c04750abf774e94680e09f558749b1022b6d28c9a619c6e3f8e5c7824c1eb63c"
+    },
+    "base_mthreads": {
+      "root": "bases/mthreads",
+      "manifest": "manifests/base_mthreads.json",
+      "manifest_sha256": "c968d60928676567ac0865ebb19834cba309e44144ff21b6f73fbd6f5e10fe67"
+    },
+    "base_thead": {
+      "root": "bases/thead",
+      "manifest": "manifests/base_thead.json",
+      "manifest_sha256": "693faa3afe32e6e07e3ed993a6925d3f6f5c7d944a511f6cf147500f963915e1"
+    },
+    "base_hcu": {
+      "root": "bases/hcu",
+      "manifest": "manifests/base_hcu.json",
+      "manifest_sha256": "e859f6fc44de94fb38f12c343584b916ae8be5e134b75f01fdd1ea7e4c8cf3cc"
+    },
+    "supplement": {
+      "root": "supplement",
+      "manifest": "manifests/supplement.json",
+      "manifest_sha256": "ba756dfae483317d0d9d54cae22dfbbf2ca9b63a1e31946221a4206239785077"
+    },
+    "reproduction": {
+      "root": "reproduction",
+      "manifest": "manifests/reproduction.json",
+      "manifest_sha256": "e36ce91f6ac470dd47d44260a6818ebdcee5efd7b8a05b6efb772b9b35b2f32a"
+    }
+  },
+  "control_files": {
+    ".gitattributes": "e653a680b7c43250c8cf3b4bb7cabc1f8d8708fe32911c5df49a116da44c070e",
+    "NOTICE.md": "46e34c404e1951165b1d4c48c3ee1a9791ed8cf7c49d1bc48ab6662ea854734e",
+    "platforms.lock.json": "ac4983dd40b4034dd2a78dab64caee153e535c5f4720ba02f5b437ca9be8c98b",
+    "README.md": "db7f05f79a8626f8ea97238f9805d60c191885e3dbbec6cb0d46ea6f3625379a",
+    "scripts/export_platform.py": "d013bbcb8bc93df7633c7c27c6d5f3d684bca75bd6aa0eb640001ae2907f102f",
+    "scripts/verify_bundle.py": "f8b55b98a2a6ffaa50e8fc23c19c5859a43f1c5f9a61d5d63cf51ef551cfe374"
+  }
+}
